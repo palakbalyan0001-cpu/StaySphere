@@ -13,6 +13,7 @@ import { getroomById } from "../../../API/rooms";
 import { nightsBetween } from "../../../utils/helpers";
 import { IMAGE_URL } from "../../../../config";
 import { verifyPayment } from "../../../API/payment";
+import { API_URL } from "../config";
 
 export function Booking() {
   const { id } = useParams();
@@ -48,7 +49,7 @@ export function Booking() {
         price: room[0].pricePerNight * nights,
       };
 
-      const res = await fetch(`http://localhost:3000/user/booking/${roomid}`, {
+      const res = await fetch(`${API_URL}/user/booking/${roomid}`, {
         credentials: "include",
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -73,14 +74,14 @@ export function Booking() {
     try {
       const amount = room[0].pricePerNight * nights; 
 
-      const keyRes = await fetch(`http://localhost:3000/key`, {
+      const keyRes = await fetch(`${API_URL}/key`, {
         credentials: "include",
         method: "GET",
         headers: { "Content-Type": "application/json" },
       });
       const { key } = await keyRes.json(); 
 
-      const orderRes = await fetch(`http://localhost:3000/payment/create-order`, {
+      const orderRes = await fetch(`${API_URL}/payment/create-order`, {
         credentials: "include",
         method: "POST",
         headers: { "Content-Type": "application/json" },

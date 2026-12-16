@@ -1,3 +1,4 @@
+import { API_URL } from "../config";
 import { Col, Container ,Row} from "react-bootstrap"
 import { Formdata } from "../../components/Form"
 import { fields } from "../../data/Guest/fields"
@@ -23,7 +24,7 @@ export function Register(){
     })
     const handleregister=async(values)=>{
         try{
-            const result=await fetch('http://localhost:3000/home/register',{
+            const result=await fetch(`${API_URL}/home/register`,{
                 method:"POST",
                 headers: {
                    "Content-Type": "application/json",

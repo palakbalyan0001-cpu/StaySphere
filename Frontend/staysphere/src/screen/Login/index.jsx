@@ -8,7 +8,7 @@ import * as yup from "yup"
 import { useEffect } from "react";
 import { useDispatch } from "react-redux"
 import { logout ,login} from "../../features/authslicer"
-
+import { API_URL } from "../config";
 
 export function Login(){
     // const [user,setuser]=useState({})
@@ -26,7 +26,7 @@ export function Login(){
     const handleLogin=async(values,formik)=>{
         
         try{
-            const res=await fetch("http://localhost:3000/home/login",{
+            const res=await fetch(`${API_URL}/home/login`,{
                 method:"POST",
                 headers:{
                     "Content-Type":"application/json"

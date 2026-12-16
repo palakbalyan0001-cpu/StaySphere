@@ -1,8 +1,9 @@
 import { api } from "./axios";
+import { API_URL } from "../config";
 
 export const getMyBooking=async()=>{
 
-    const res=await fetch("http://localhost:3000/booking/my",{
+    const res=await fetch(`${API_URL}/booking/my`,{
         method:"GET",
         headers:{
             "Content-Type":"application/json"

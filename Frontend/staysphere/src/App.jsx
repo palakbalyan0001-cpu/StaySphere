@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import {Route,Routes} from "react-router-dom"
 
+import { API_URL } from "../config";
+
 import { Home } from './screen/Guest/Home'
 import { About } from './screen/Guest/About'
 import { Rooms } from './screen/Guest/Rooms'
@@ -41,7 +43,7 @@ function App() {
   useEffect(()=>{
       async function checkrole(){
         try{
-          const res=await fetch("http://localhost:3000/",{
+          const res=await fetch(`${API_URL}/`,{
             credentials:"include"
           })
           const result=await res.json()
