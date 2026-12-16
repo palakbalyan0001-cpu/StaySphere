@@ -45,7 +45,7 @@ app.use("/user",userroute);
 app.use("/admin",admin);
 app.use("/payment",payment);
 
-app.listen(3000,()=>{
+app.listen(3000,"0.0.0.0",()=>{
     console.log("server started")
     connectdb()
 })
