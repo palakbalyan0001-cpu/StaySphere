@@ -8,7 +8,7 @@ import * as yup from "yup"
 import { useEffect } from "react";
 import { useDispatch } from "react-redux"
 import { logout ,login} from "../../features/authslicer"
-import { API_URL } from "../config";
+import { API_URL } from "../../../config";
 
 export function Login(){
     // const [user,setuser]=useState({})

@@ -13,7 +13,7 @@ import { getroomById } from "../../../API/rooms";
 import { nightsBetween } from "../../../utils/helpers";
 import { IMAGE_URL } from "../../../../config";
 import { verifyPayment } from "../../../API/payment";
-import { API_URL } from "../config";
+import { API_URL } from "../../../../config";
 
 export function Booking() {
   const { id } = useParams();

@@ -1,5 +1,5 @@
 import { api } from "./axios";
-import { API_URL } from "../config";
+import { API_URL } from "../../config";
 
 export const getMyBooking=async()=>{
 

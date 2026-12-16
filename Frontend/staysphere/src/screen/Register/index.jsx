@@ -1,4 +1,4 @@
-import { API_URL } from "../config";
+import { API_URL } from "../../../config";
 import { Col, Container ,Row} from "react-bootstrap"
 import { Formdata } from "../../components/Form"
 import { fields } from "../../data/Guest/fields"
